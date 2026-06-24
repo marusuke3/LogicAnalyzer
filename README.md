@@ -1,2 +1,2 @@
 # LogicAnalyzer
-Restore Optimize100M32ch
+Restore Optimize's 100M32ch logic analyzer
